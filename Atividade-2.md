@@ -1,0 +1,4 @@
+Um exemplo de aplicação da Computação Gráfica é a modelagem 3D de imóveis e estruturas, bastante utilizada na área de engenharia civil e/ou arquitetura. Quando se trata de engenharia, pode-se, com um software de modelagem 3D, criar uma maquete de uma estrutura  e simular  a física do mundo real para encontrar possíveis problemas ou erros na estrutura. Assim, é mais fácil de construir algo com total certeza de que não haverá defeitos de construção. Já quando se trata de arquitetura, é possível usar para o desenvolvimento de um design do imóvel e decoração de interiores, possibilitando uma prototipagem do imóvel, e um planejamento de um imóvel ideal.
+Escolhemos essa aplicação pois é algo muito utilizado nos dias de hoje. Pode-se ver que a necessidade de proficiência em softwares como os softwares CAD cresce a cada dia.
+Referências: https://repositorio.unesp.br/bitstream/handle/11449/203628/000916249.pdf?sequence=1
+

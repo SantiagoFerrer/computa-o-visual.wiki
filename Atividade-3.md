@@ -6,7 +6,8 @@ Faça uma pesquisa sobre como é possível:
    com base em um valor limite (threshold). Em Python, pode ser usada a biblioteca Scikit-image para realizar a limiarização de uma imagem. Código 
    exemplo:
        
-   ![Captura de tela 2023-03-27 103806](https://user-images.githubusercontent.com/64154662/227954922-786ff557-9b99-4ed2-ae80-304948d3b0cb.png)
+   ![Captura de tela 2023-03-27 114807](https://user-images.githubusercontent.com/64154662/227976144-f8915561-39be-436b-81b9-c22c6ea4146a.png)
+
    
    A imagem é carregada usando a função io.imread() e convertida em escala de cinza usando a função rgb2gray() da biblioteca Scikit-image. O 
    valor de limiar é calculado usando o método de Otsu, que é implementado pela função threshold_otsu() da biblioteca Scikit-image. Finalmente, a 
@@ -20,7 +21,7 @@ Faça uma pesquisa sobre como é possível:
    Para plotar o histograma de uma imagem em tons de cinza usando Python, scikit-image e matplotlib, pode ser usada a função hist() da biblioteca 
    matplotlib. Código de exemplo:
    
-   ![Captura de tela 2023-03-27 104359](https://user-images.githubusercontent.com/64154662/227956611-75d91049-c58a-4d43-b4fe-a5acb373516a.png)
+   ![Captura de tela 2023-03-27 115417](https://user-images.githubusercontent.com/64154662/227978019-5dc2ff56-dad6-4ac0-98d9-b63ffa0ff9e2.png)
    
    Neste exemplo, a imagem em tons de cinza é carregada usando a função io.imread() da biblioteca Scikit-image com o parâmetro as_gray=True. Em 
    seguida, a função hist() da biblioteca matplotlib é usada para traçar o histograma da imagem, o parâmetro bins especifica o número de caixas do 
@@ -28,6 +29,7 @@ Faça uma pesquisa sobre como é possível:
    plotado na tela. As funções plt.xlabel() e plt.ylabel() são usadas para definir os rótulos dos eixos x e y do gráfico.
    
    Referência: https://datacarpentry.org/image-processing/05-creating-histograms/
+
 
 3- Plotar o histograma de uma imagem colorida (um histograma por canal de cor) usando Python, scikit-image e matplotlib.
    

@@ -1,4 +1,5 @@
 Faça uma pesquisa sobre como é possível:
+
 1- Realizar a limiarização de uma imagem usando Python e scikit-image.
    
    A limiarização é uma técnica de processamento de imagem que consiste em converter uma imagem em escala de cinza em uma imagem binária (preto e 

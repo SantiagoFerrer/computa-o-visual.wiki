@@ -35,7 +35,16 @@ Faça uma pesquisa sobre como é possível:
 
 4- Equalizar o histograma de uma imagem usando Python e scikit-image.
    
+   Para equalizar o histograma de uma imagem usando Python e scikit-image, é usada a função exposure.equalize_hist() da biblioteca scikit-image.
+   Código exemplo:
    
-   
+  ![Captura de tela 2023-03-27 110439](https://user-images.githubusercontent.com/64154662/227963040-fb3b9c63-9656-4d59-ac48-66109f0ddea4.png)
+
+  A imagem em tons de cinza é carregada usando a função io.imread() da biblioteca Scikit-image com o parâmetro as_gray=True. Em seguida, a função 
+  exposure.equalize_hist() da biblioteca scikit-image é usada para equalizar o histograma da imagem. A imagem original e a imagem equalizada são plotadas 
+  usando a biblioteca matplotlib. As funções plt.subplots(), ax.ravel(), ax.imshow(), ax.set_title() e plt.tight_layout() são usadas para criar uma 
+  figura com duas subplots, exibir as imagens e definir os títulos de cada subplot.
+  Referência: [https://stackoverflow.com/questions/47117179/histogram-equalization-skimage](https://stackoverflow.com/questions/47117179/histogram- 
+  equalization-skimage)
 5- Detectar (concluir) que uma foto está subexposta ou que está superexposta, analisando o histograma.
 6- Detectar (concluir) se uma imagem está com baixo contraste ou alto contraste, analisando o histograma.

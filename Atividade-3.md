@@ -23,6 +23,7 @@ Faça uma pesquisa sobre como é possível:
    
    ![Captura de tela 2023-03-27 115417](https://user-images.githubusercontent.com/64154662/227978019-5dc2ff56-dad6-4ac0-98d9-b63ffa0ff9e2.png)
    
+
    Neste exemplo, a imagem em tons de cinza é carregada usando a função io.imread() da biblioteca Scikit-image com o parâmetro as_gray=True. Em 
    seguida, a função hist() da biblioteca matplotlib é usada para traçar o histograma da imagem, o parâmetro bins especifica o número de caixas do 
    histograma e o parâmetro range especifica o intervalo dos valores do histograma. Por fim, a função plt.show() é usada para mostrar o histograma 
@@ -36,7 +37,8 @@ Faça uma pesquisa sobre como é possível:
    Para plotar o histograma de uma imagem colorida usando Python, scikit-image e matplotlib, é preciso plotar um histograma para cada canal de cor 
    (vermelho, verde e azul). Código exemplo:
    
-   ![Captura de tela 2023-03-27 105636](https://user-images.githubusercontent.com/64154662/227960623-8cdc63bc-90fb-4e52-bcfa-d225629b6204.png)
+   ![Captura de tela 2023-03-27 120632](https://user-images.githubusercontent.com/64154662/227981866-65aa223c-5d7a-44de-b008-e49c5d5b987f.png)
+
 
    A imagem é carregada usando a função io.imread() da biblioteca Scikit-image, a função plt.hist() da biblioteca matplotlib é usada para traçar o 
    histograma de cada canal de cor, a função plt.subplot() é usada para criar um layout de subgráficos de 1x3 para exibir o histograma de cada canal de 

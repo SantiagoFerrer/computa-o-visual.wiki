@@ -37,7 +37,7 @@ Faça uma pesquisa sobre como é possível:
    Para plotar o histograma de uma imagem colorida usando Python, scikit-image e matplotlib, é preciso plotar um histograma para cada canal de cor 
    (vermelho, verde e azul). Código exemplo:
    
-   ![Captura de tela 2023-03-27 120632](https://user-images.githubusercontent.com/64154662/227981866-65aa223c-5d7a-44de-b008-e49c5d5b987f.png)
+   ![Captura de tela 2023-03-27 120950](https://user-images.githubusercontent.com/64154662/227982829-87f3516f-3078-4fe4-acf4-1734027eca1e.png)
 
 
    A imagem é carregada usando a função io.imread() da biblioteca Scikit-image, a função plt.hist() da biblioteca matplotlib é usada para traçar o 

@@ -31,8 +31,8 @@ Em resumo, a OpenGL é uma API gráfica mais antiga e de nível mais alto, que s
 
 Referências:
 
-https://registry.khronos.org/vulkan/
-https://www.khronos.org/opengl/
-https://developer.android.google.cn/ndk/guides/graphics/getting-started?hl=pt-br
-https://www.inf.pucrs.br/~manssour/CG/p-OpenGL/index.html
+1 - https://registry.khronos.org/vulkan/
+2 - https://www.khronos.org/opengl/
+3 - https://developer.android.google.cn/ndk/guides/graphics/getting-started?hl=pt-br
+4 - https://www.inf.pucrs.br/~manssour/CG/p-OpenGL/index.html
 
